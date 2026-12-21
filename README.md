@@ -112,3 +112,7 @@ This is an evolving alpha. The one-sentence workflow is now specified across all
 **0.2.0-alpha · 实验阶段 · 暂无平台通过正式认证。**
 
 本版本已将一句话构建流程写入六个平台的实际指令入口，但生成效果、运行工具可用性和宿主兼容性仍需分别实测。
+
+#License/许可
+This project is licensed under the MITNC license.
+本项目采用 MITNC 许可证。
